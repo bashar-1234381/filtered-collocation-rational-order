@@ -111,7 +111,7 @@ chooses to add them:
 - The 165-run full certificate pipeline (Section 5.3, steps 1–4), which
   additionally needs the Chebyshev coefficients of the computed
   solution $\widehat{u}_r$ as input to the residual-bound aggregation;
-  `mittag_leffler_ball.py` already supplies the one piece of pipeline
+  `mittag_leffler_ball.py` already supplies the one piece of that
   pipeline (step 5–6) that does not depend on those coefficients.
 
 ## License
