@@ -7,7 +7,7 @@ Supporting code and data for:
 
 This repository is referenced from the manuscript's **Data availability
 statement**. It is archived on Zenodo with a permanent DOI:
-[10.5281/zenodo.24722767](https://doi.org/10.5281/zenodo.24722767).
+[10.5281/zenodo.24723492](https://doi.org/10.5281/zenodo.24723492).
 
 ## What is, and is not, reproduced here
 
@@ -111,7 +111,7 @@ chooses to add them:
 - The 165-run full certificate pipeline (Section 5.3, steps 1–4), which
   additionally needs the Chebyshev coefficients of the computed
   solution $\widehat{u}_r$ as input to the residual-bound aggregation;
-  `mittag_leffler_ball.py` already supplies the one piece of that
+  `mittag_leffler_ball.py` already supplies the one piece of pipeline
   pipeline (step 5–6) that does not depend on those coefficients.
 
 ## License
@@ -123,7 +123,11 @@ itself is copyright its author and publisher.
 
 ## Citation
 
-If you use this code, please cite the manuscript above (full citation
-to be updated once the DOI of the published version is assigned) and,
-for this repository, the Zenodo record:
-[10.5281/zenodo.24722767](https://doi.org/10.5281/zenodo.24722767).
+If you use this code, please cite the manuscript:
+
+> B. A. ALSawaf, "Stability and A Posteriori Error Bounds for Filtered
+> Collocation of Caputo and Abel–Volterra Equations of Rational Order,"
+> Zenodo, 2026. https://doi.org/10.5281/zenodo.24726400
+
+and, for this repository, the Zenodo record:
+[10.5281/zenodo.24723492](https://doi.org/10.5281/zenodo.24723492).
